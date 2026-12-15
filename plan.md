@@ -1,5 +1,11 @@
 # Thermoregulation · Lesson plan
 
+## Production · December 15, 2026
+
+[Open the live lesson](https://dr-garcia-thermoregulation.netlify.app/) · [GitHub](https://github.com/victogarcia4/thermoregulation_homeostasis) · [Chapter 6 portal](https://dr-garcia-integumentary-system.netlify.app/)
+
+Netlify publishes the `app` directory automatically from `main`. In production, Chrome played the 720p video, loaded 52 English caption cues, tested all 8 scene links, and exercised speed, transcript seeking and listening mode. All five study activities, 14 atlas views, four case recordings, scoring, retries and resets were checked. Keyboard, narrow-screen and enlarged-text checks passed. The six axe scans reported no violations under the selected rules. Checks also verified the published video size, byte-range seeking, caption files and transcripts. Automated checks do not establish full accessibility. Screen reader and physical device review are still advisable.
+
 Trace a negative feedback loop and predict how blood flow, humidity and muscle activity change heat balance.
 
 Start by asking students to consider the opening question. “Imagine running across campus. Working muscles release heat as they use energy.” Pause before the last scene and invite a prediction.
@@ -23,4 +29,4 @@ Use the atlas to compare models with anatomical references. Ask students to iden
 
 OpenStax, *Anatomy and Physiology 2e*, sections [1.5](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis), [5.3](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system), [24.6](https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance).
 
-Instructor approved the videos on December 15, 2026. [Source repository](https://github.com/victogarcia4/thermoregulation_homeostasis) · Production branch `main`.
+Instructor approved the videos on December 15, 2026.

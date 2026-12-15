@@ -1,6 +1,12 @@
 # Thermoregulation · Production handoff
 
-Instructor approved the videos on December 15, 2026. [Source repository](https://github.com/victogarcia4/thermoregulation_homeostasis) · Production branch `main`.
+## Production · December 15, 2026
+
+[Open the live lesson](https://dr-garcia-thermoregulation.netlify.app/) · [GitHub](https://github.com/victogarcia4/thermoregulation_homeostasis) · [Chapter 6 portal](https://dr-garcia-integumentary-system.netlify.app/)
+
+Netlify publishes the `app` directory automatically from `main`. In production, Chrome played the 720p video, loaded 52 English caption cues, tested all 8 scene links, and exercised speed, transcript seeking and listening mode. All five study activities, 14 atlas views, four case recordings, scoring, retries and resets were checked. Keyboard, narrow-screen and enlarged-text checks passed. The six axe scans reported no violations under the selected rules. Checks also verified the published video size, byte-range seeking, caption files and transcripts. Automated checks do not establish full accessibility. Screen reader and physical device review are still advisable.
+
+Instructor approved the videos on December 15, 2026.
 
 Created by Dr. Victor Garcia Martinez, MSN-FNP, RN  
 Associate Professor  
@@ -23,9 +29,5 @@ The model uses simplified spatial relationships, enlarged details, compressed ti
 ## Validation on December 15, 2026
 
 Both encodes decoded end to end. The 52 ordered VTT cues reproduce the script text. Chrome 159.0.8154.59 exercised all chapters, 14 atlas views, every scored item, wrong answers, retries, restart, transcript seeking, media controls and all four case recordings. Desktop and narrow viewport checks found no page overflow. Six axe scans returned no violations in the selected WCAG rules. See the chapter test report for limits.
-
-## Release
-
-Publish only the intended files to main and connect the standalone site to the corresponding repository. The publish directory is app. Verify captions, seeking, navigation, practice scores and accessibility settings on the live URL. Update these documents with the actual links and results.
 
 OpenStax, *Anatomy and Physiology 2e*, sections [1.5](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis), [5.3](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system), [24.6](https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance).
