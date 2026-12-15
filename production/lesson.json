@@ -1,0 +1,135 @@
+{
+  "slug": "thermoregulation_homeostasis",
+  "title": "Thermoregulation",
+  "sub": "Skin and homeostasis",
+  "scenes": [
+    [
+      "A run on a warm day",
+      "A run on a warm day",
+      [
+        "Imagine running across campus. Working muscles release heat as they use energy.",
+        "Warm blood carries some of that heat toward the skin.",
+        "Temperature sensors in the skin and deeper tissues provide information to the hypothalamus in the brain.",
+        "The hypothalamus coordinates responses that limit the rise in core temperature."
+      ]
+    ],
+    [
+      "Cutaneous vasodilation",
+      "Cutaneous vasodilation",
+      [
+        "Look at the small artery feeding the skin. Smooth muscle in its wall relaxes.",
+        "As the opening widens, more blood can reach the superficial vessels.",
+        "When the surroundings are cooler than the skin, this helps transfer heat to the environment.",
+        "A change in skin color may be subtle. The key change is blood flow."
+      ]
+    ],
+    [
+      "Eccrine secretion",
+      "Eccrine secretion",
+      [
+        "Find the coil deep in the skin and trace its narrow duct to a surface pore.",
+        "Sympathetic nerve signals stimulate the gland to release watery sweat.",
+        "Follow a droplet as it travels up the duct and spreads over the surface.",
+        "Getting wet is only the first step in evaporative cooling."
+      ]
+    ],
+    [
+      "Evaporation and humidity",
+      "Evaporation and humidity",
+      [
+        "Watch a drop shrink as water molecules escape into the air.",
+        "Changing liquid water into vapor takes energy. Some of that energy comes from warm skin.",
+        "In humid air, sweat evaporates more slowly. More liquid may stay on the skin or drip away.",
+        "A person can sweat heavily and still gain heat."
+      ]
+    ],
+    [
+      "Three other heat paths",
+      "Three other heat paths",
+      [
+        "Skin also exchanges heat without losing water.",
+        "Radiation transfers energy by infrared waves. You can lose heat to a cool wall without touching it.",
+        "Conduction moves heat through direct contact, as when you hold a cold bottle.",
+        "Convection carries heat away in moving air or water. Hotter surroundings can reverse heat transfer."
+      ]
+    ],
+    [
+      "Conserving core heat",
+      "Conserving core heat",
+      [
+        "Now imagine standing outside in a cold wind.",
+        "Smooth muscle contracts around cutaneous arterioles, narrowing their openings.",
+        "Less warm blood reaches the skin, reducing the rate of heat loss. Sweating also decreases.",
+        "Your hands may feel cold while your core stays close to its usual temperature."
+      ]
+    ],
+    [
+      "Making more heat",
+      "Making more heat",
+      [
+        "When conservation is not enough, skeletal muscles can contract involuntarily.",
+        "These small repeated contractions use energy and release heat. We call this shivering.",
+        "As core temperature recovers, the drive to shiver decreases.",
+        "A response that reduces the original disturbance is negative feedback."
+      ]
+    ],
+    [
+      "Fever or overheating?",
+      "Fever or overheating?",
+      [
+        "Suppose two people have the same elevated temperature. One is shivering and the other is sweating.",
+        "During a rising fever, immune signals raise the hypothalamic set point. The body can respond as if it were cold.",
+        "In environmental hyperthermia, heat gain exceeds heat loss without that rise in the set point.",
+        "Aging can reduce sweating and skin blood flow responses, leaving less capacity to shed heat."
+      ]
+    ]
+  ],
+  "experiments": [
+    "Less sweat evaporates when the air already contains a lot of water vapor. More heat stays in the body even when sweat is visible.",
+    "Direct contact transfers energy by conduction. The warmer hand loses heat to the cooler metal.",
+    "Less warm blood would reach the skin. Heat transfer from the core to the cooler room would be limited.",
+    "The current temperature may now be above the target. Skin vessels can widen and sweating can increase until the temperature falls."
+  ],
+  "problems": [
+    [
+      "A humid afternoon",
+      "How can the same run produce more heat storage in humid air?",
+      3
+    ],
+    [
+      "A cold handrail",
+      "Which process moves heat from your hand into a cold metal rail?",
+      4
+    ],
+    [
+      "Narrower vessels",
+      "What if skin vessels remained constricted during exercise in a cool room?",
+      1
+    ],
+    [
+      "A falling set point",
+      "What might happen as the set point returns to normal after a fever?",
+      7
+    ]
+  ],
+  "keys": [
+    "sense",
+    "dilate",
+    "sweat",
+    "vapor",
+    "exchange",
+    "narrow",
+    "shiver",
+    "balance"
+  ],
+  "pics": [
+    3,
+    4,
+    6,
+    2,
+    7,
+    0,
+    3,
+    4
+  ]
+}
